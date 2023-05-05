@@ -1,5 +1,27 @@
 Welcome to the test wiki!
+ホームは[ここ](https://github.com/ahiru3test/test/wiki)。
 
-これは*斜体*のテスト
-これは*Italic*のテスト
+# 文字の大きさテスト
+#   大きい文字
+##  次に大きい文字
+### その次に大きい文字
+
+# 斜体のテスト
+これは*Italic*のテスト、これは*斜体*にならないテスト。
+
+# 箇条書きのテスト
+  ↓以下
+
+  1. aaa
+    aaaの内容
+  
+  2. bbb
+    bbbの内容
+
+# 表のテスト
+  |aaaaaaaaaaaaaaaa|b      |ccc            |dddddddddd          |
+  |:---------------|:-----:|:-------------:|:------------------:|
+  |aaaaa           |  Yes  | テスト１の表記|                    |
+  |bbbbbbbbbb      |  Yes  |テスト２の表記 |                    |
+  |c               |  No   | テスト３の表記|                    |
 
