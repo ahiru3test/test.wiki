@@ -40,5 +40,5 @@ bbb
 ccc
 ```
 # 画像のテスト
-[![GitHub](image/github-mark-white.png)](https://github.com/)
+[![GitHub](image/github-mark-white.png)](https://github.com/){:target="_blank"}
 <!-- <img width="1158" alt="github-mark-white.png" src="image/github-mark-white.png"> -->
