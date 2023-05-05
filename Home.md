@@ -9,6 +9,9 @@ Welcome to the test wiki!
 # 斜体のテスト
 これは*Italic*のテスト、これは*斜体*にならないテスト。
 
+# 強調のテスト
+これは`強調`のテスト。
+
 # 箇条書きのテスト
   ↓以下
 
@@ -32,3 +35,9 @@ Welcome to the test wiki!
   |bbbbbbbbbb      |  Yes  |テスト２の表記 |                    |
   |c               |  No   | テスト３の表記|                    |
 
+# 引用のテスト
+```shell:sample.conf
+aaa
+bbb
+ccc
+```
