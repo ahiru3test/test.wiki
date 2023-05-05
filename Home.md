@@ -6,13 +6,8 @@ Welcome to the test wiki!
 ##  次に大きい文字
 ### その次に大きい文字
 
-# 斜体のテスト
 これは*Italic*のテスト、これは*斜体*にならないテスト。
-
-# 強調のテスト
 これは**強調**のテスト。
-
-# 白地のテスト
 これは`白地`のテスト。
 
 # 箇条書きのテスト
@@ -39,8 +34,11 @@ Welcome to the test wiki!
   |c               |  No   | テスト３の表記|                    |
 
 # 引用のテスト
-```shell:sample.conf
+```これはコメント
 aaa
 bbb
 ccc
 ```
+# 画像のテスト
+[![GitHub](image/github-mark-white.png)](https://github.com/)
+<!-- <img width="1158" alt="github-mark-white.png" src="image/github-mark-white.png"> -->
