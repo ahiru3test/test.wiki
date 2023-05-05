@@ -21,7 +21,7 @@ Welcome to the test wiki!
   - bbb
 
   ↓さらに
-  1. ccc ccc
+  3. ccc ccc
 
   2. ddd ddd
 
