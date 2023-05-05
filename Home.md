@@ -44,4 +44,4 @@ ccc
 [![GitHub](image/github-mark-white.png)](https://github.com/){:target="_blank"}
 
 # 2
-<a href="https://github.com/" target="_blank" rel="noopener noreferrer"><img width="128" height="128" alt="github-mark-white.png" src="image/github-mark-white.png"></a>
+<a href="https://github.com/" target="_blank" rel="noopener noreferrer"><img width="64" height="64" alt="github-mark.png" src="image/github-mark.png"> © 2023 GitHub, Inc.</a>
