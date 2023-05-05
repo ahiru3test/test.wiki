@@ -43,3 +43,6 @@ ccc
   1. [![GitHub](image/github-mark-white.png)](https://github.com/){:target="_blank"}
 
   2. <a href="https://github.com/" target="_blank" rel="noopener noreferrer"><img width="32" height="32" alt="github-mark.png" src="image/github-mark.png"> © 2023 GitHub, Inc.</a>
+
+  3. [![桜](image/github-mark.png)][1]
+[1]: https://github.com/
