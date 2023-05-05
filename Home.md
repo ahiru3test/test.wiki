@@ -12,11 +12,18 @@ Welcome to the test wiki!
 # 箇条書きのテスト
   ↓以下
 
-  1. aaa
-     aaaの内容
+  1. aaa aaaの内容
   
-  2. bbb
-     bbbの内容
+  2. bbb bbbの内容
+
+  ↓もう一つ
+  - aaa
+  - bbb
+
+  ↓さらに
+  1. ccc ccc
+
+  2. ddd ddd
 
 # 表のテスト
   |aaaaaaaaaaaaaaaa|b      |ccc            |dddddddddd          |
