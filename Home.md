@@ -36,11 +36,11 @@ Welcome to the test wiki!
   2. ddd ddd
 
 # 表のテスト
-  |aaaaaaaaaaaaaaaa|b      |ccc            |dddddddddd          |
-  |:---------------|:-----:|:-------------:|:------------------:|
-  |aaaaa           |  Yes  | テスト１の表記|                    |
-  |bbbbbbbbbb      |  Yes  |テスト２の表記 |                    |
-  |c               |  No   | テスト３の表記|                    |
+  |左寄せ          |センタリング|右寄せ    |寄せ無し|
+  |:---------------|:-----:|--------------:|--------|
+  |aaaaa           |  Yes  | テスト１      |aaaa    |
+  |bbbbbbbbbb      |  Yes  |テスト２の表記 |  bbbb  |
+  |c               |  No   | テスト３の表記|    cccc|
 
 # 引用のテスト
 ```これはコメント
