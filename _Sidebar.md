@@ -3,7 +3,7 @@
 ### アイテム
 |[装備品](https://github.com/ahiru3test/test/wiki/Equip)|[設備](https://github.com/ahiru3test/test/wiki/Facility)|＊＊＊|
 |:----:|:----:|:----:|
-|＊＊＊|日用品|＊＊＊|
+|＊＊＊|[日用品](https://github.com/ahiru3test/test/wiki/Stock)|＊＊＊|
 |＊＊＊|＊＊＊|＊＊＊|
 
 
