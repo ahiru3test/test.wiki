@@ -2,5 +2,5 @@
 
 |バッグ:<br>|コート:<br> |アクセ:<br> |
 |:----:|:----:|:----:|
-|メインPC:<br>[BC-GN1597R274K-192](https://www.biccamera.com/bc/item/6986812/#bcs_detail)<br> |デスク:<br>|サブPC:<br>[Latitude 5285]https://kakaku.com/item/K0000971006/spec/?lid=spec_anchorlink_details#tab<br>|
+|メインPC:<br>[BC-GN1597R274K-192](https://www.biccamera.com/bc/item/6986812/#bcs_detail)<br> |デスク:<br>|サブPC:<br>[Latitude 5285](https://kakaku.com/item/K0000971006/spec/?lid=spec_anchorlink_details#tab)<br>|
 |足:<br> |下:<br> |靴:<br> |
